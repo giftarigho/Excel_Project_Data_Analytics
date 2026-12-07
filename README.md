@@ -2,4 +2,4 @@
 
 This is my first excel project demostarting my excel  skills
 
-I  edited this on githu.
+I  edited this on GitHub.
